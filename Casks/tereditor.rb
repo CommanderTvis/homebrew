@@ -1,6 +1,6 @@
 cask "tereditor" do
-  version "0.0.0-nightly.20261207.9c0dddd"
-  sha256 "613ce14c972a2a38718be9d67d37d7b57f79c987efb70bad82de0546950428d7"
+  version "0.0.0-nightly.20261208.6cd2bf5"
+  sha256 "7fd6fb7ecfa93f847192a2651a665535db50ffefcf8058b5beb1c8e68966bd30"
 
   url "https://github.com/CommanderTvis/tereditor/releases/download/nightly/tereditor-nightly.dmg"
   name "tereditor"
